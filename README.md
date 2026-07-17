@@ -21,7 +21,7 @@ A student career operating system that combines application tracking, certificat
 
 ### CareerLens
 
-[Live Demo](https://jasonbinong.github.io/CareerLens-AI/) | [Repository](https://github.com/jasonbinong/CareerLens-AI) | [Case Study](https://jasonbinong.github.io/careerlens-case-study.html)
+[Live Demo](https://jasonbinong.github.io/CareerLens/) | [Repository](https://github.com/jasonbinong/CareerLens) | [Case Study](https://jasonbinong.github.io/careerlens-case-study.html)
 
 A labor market intelligence dashboard that analyzes internship and entry-level job postings, identifies high-demand skills, compares resume text against market needs, and generates decision briefs, application packets, and learning roadmaps.
 
@@ -29,7 +29,7 @@ A labor market intelligence dashboard that analyzes internship and entry-level j
 
 ### LearnWise
 
-[Live Demo](https://jasonbinong.github.io/LearnWise-AI/) | [Repository](https://github.com/jasonbinong/LearnWise-AI) | [Case Study](https://jasonbinong.github.io/learnwise-case-study.html)
+[Live Demo](https://jasonbinong.github.io/LearnWise/) | [Repository](https://github.com/jasonbinong/LearnWise) | [Case Study](https://jasonbinong.github.io/learnwise-case-study.html)
 
 An academic resource optimization platform that ranks study resources by urgency, topic weakness, time required, learning preference, and expected academic impact.
 
@@ -46,8 +46,8 @@ A choice-based campus life strategy game where players balance health, food, gra
 ## Suggested Pinned Repo Order
 
 1. [Nexus AI](https://github.com/jasonbinong/Nexus-AI)
-2. [CareerLens](https://github.com/jasonbinong/CareerLens-AI)
-3. [LearnWise](https://github.com/jasonbinong/LearnWise-AI)
+2. [CareerLens](https://github.com/jasonbinong/CareerLens)
+3. [LearnWise](https://github.com/jasonbinong/LearnWise)
 4. [15 Weeks at UMBC](https://github.com/jasonbinong/15-Weeks-At-UMBC)
 5. [Portfolio](https://github.com/jasonbinong/jasonbinong.github.io)
 
