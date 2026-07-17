@@ -59,7 +59,6 @@ A choice-based campus life strategy game where players balance health, food, gra
 
 ## Certifications
 
-- Career Essentials in Generative AI by Microsoft and LinkedIn
 - IBM Artificial Intelligence Fundamentals
 - Google Data Analytics Professional Certificate
 - Oracle Cloud Infrastructure 2025 Certified Foundations Associate
