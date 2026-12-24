@@ -22,7 +22,7 @@ I connected job search, skill analysis and application tracking. Pick a skill to
 
 **JavaScript · Python · FastAPI · SQLite · GitHub Actions**
 
-[Explore jobs](https://jasonbinong.github.io/beyond-apply/) · [Case study](https://jasonbinong.github.io/nexus-case-study.html) · [Source code](https://github.com/jasonbinong/Nexus-AI)
+[Explore jobs](https://jasonbinong.github.io/beyond-apply/) · [Case study](https://jasonbinong.github.io/beyond-apply-case-study.html) · [Source code](https://github.com/jasonbinong/Nexus-AI)
 
 ### 03  /  15 Weeks at UMBC
 
