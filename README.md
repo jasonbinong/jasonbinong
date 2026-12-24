@@ -14,7 +14,7 @@ Can you build a better squad than a model with €50 million? I tested Ridge, Ra
 
 **Python · SQL · BigQuery · Tableau**
 
-[Beat the Market](https://jasonbinong.github.io/transferiq/challenge.html) · [Research report](https://jasonbinong.github.io/transferiq/TransferIQ-report.pdf) · [Source code](https://github.com/jasonbinong/jasonbinong.github.io/tree/main/transferiq)
+[Beat the Market](https://jasonbinong.github.io/transferiq/challenge.html) · [Research report](https://jasonbinong.github.io/transferiq/TransferIQ-report.pdf) · [Source code](https://github.com/jasonbinong/TransferIQ)
 
 ### 02  /  Beyond Apply
 
