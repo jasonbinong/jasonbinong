@@ -1,68 +1,39 @@
-# Hi, I'm Jason Binong
+[![Jason Binong — I Build Software And Analyze Data. Open Binong Arcade.](arcade.png)](https://jasonbinong.github.io/)
 
-Information Systems student building AI-powered tools for student success, career planning, and data-driven decision making.
+[**Explore my portfolio**](https://jasonbinong.github.io/) · [LinkedIn](https://www.linkedin.com/in/jason-binong-59195a391/)
 
-I am focused on combining practical software development with data analysis, generative AI, and information systems thinking. My projects are designed around real student problems: choosing what to learn next, preparing for internships, organizing career progress, and making better academic decisions.
+I study Information Systems at UMBC and evaluate AI responses at Handshake. I like building software that lets people test a decision for themselves, whether they’re picking a football squad or deciding which jobs to apply for.
 
-## Portfolio
+I’m looking for **Summer 2027 internships** in applied AI, data analytics and software engineering.
 
-[View my portfolio](https://jasonbinong.github.io/)  
-[Connect on LinkedIn](https://www.linkedin.com/in/jason-binong-59195a391/)
+## Select a project
 
-## Featured Projects
+### 01  /  TransferIQ
 
-### Nexus AI
+Can you build a better squad than a model with €50 million? I tested Ridge, Random Forest and XGBoost on 665 player-seasons across four historical windows. Ridge had the lowest average error overall, but Random Forest won in 2023.
 
-[Live Demo](https://jasonbinong.github.io/Nexus-AI/) | [Repository](https://github.com/jasonbinong/Nexus-AI) | [Case Study](https://jasonbinong.github.io/nexus-case-study.html)
+**Python · SQL · BigQuery · Tableau**
 
-A student career operating system that combines application tracking, certifications, projects, networking, interview prep, resume notes, goals, readiness scoring, and AI-style coaching into one dashboard.
+[Beat the Market](https://jasonbinong.github.io/transferiq/challenge.html) · [Research report](https://jasonbinong.github.io/transferiq/TransferIQ-report.pdf) · [Source code](https://github.com/jasonbinong/jasonbinong.github.io/tree/main/transferiq)
 
-**Skills shown:** JavaScript, Python, FastAPI, SQLite, REST API design, dashboard design, product thinking, career management systems
+### 02  /  Beyond Apply
 
-### CareerLens
+I connected job search, skill analysis and application tracking. Pick a skill to see matching openings, then find related roles using TF-IDF and cosine similarity on job titles and skills.
 
-[Live Demo](https://jasonbinong.github.io/CareerLens/) | [Repository](https://github.com/jasonbinong/CareerLens) | [Case Study](https://jasonbinong.github.io/careerlens-case-study.html)
+**JavaScript · Python · FastAPI · SQLite · GitHub Actions**
 
-A labor market intelligence dashboard that analyzes internship and entry-level job postings, identifies high-demand skills, compares resume text against market needs, and generates decision briefs, application packets, and learning roadmaps.
+[Explore jobs](https://jasonbinong.github.io/beyond-apply/) · [Case study](https://jasonbinong.github.io/nexus-case-study.html) · [Source code](https://github.com/jasonbinong/Nexus-AI)
 
-**Skills shown:** data analysis, JavaScript, Python, SQL schema design, career technology, skill-gap analysis, interactive reporting
+### 03  /  15 Weeks at UMBC
 
-### LearnWise
+I turned the trade-offs of college life into a semester strategy game. Every week, players decide how to balance grades, money and health. I adapted the original Java and Processing game for the browser with saved progress and multiple endings.
 
-[Live Demo](https://jasonbinong.github.io/LearnWise/) | [Repository](https://github.com/jasonbinong/LearnWise) | [Case Study](https://jasonbinong.github.io/learnwise-case-study.html)
+**Java · Processing · JavaScript**
 
-An academic resource optimization platform that ranks study resources by urgency, topic weakness, time required, learning preference, and expected academic impact.
+[Play the game](https://jasonbinong.github.io/15-Weeks-At-UMBC/) · [Case study](https://jasonbinong.github.io/umbc-game-case-study.html) · [Source code](https://github.com/jasonbinong/15-Weeks-At-UMBC)
 
-**Skills shown:** recommendation logic, education technology, JavaScript, student-centered design
+## Achievement vault
 
-### 15 Weeks at UMBC
-
-[Play Game](https://jasonbinong.github.io/15-Weeks-At-UMBC/) | [Repository](https://github.com/jasonbinong/15-Weeks-At-UMBC) | [Case Study](https://jasonbinong.github.io/umbc-game-case-study.html)
-
-A choice-based campus life strategy game where players balance health, food, grades, money, stress, support, and career readiness through a full UMBC semester.
-
-**Skills shown:** Java/Processing, JavaScript, game logic, state management, save/load, achievements, interactive storytelling
-
-## Suggested Pinned Repo Order
-
-1. [Nexus AI](https://github.com/jasonbinong/Nexus-AI)
-2. [CareerLens](https://github.com/jasonbinong/CareerLens)
-3. [LearnWise](https://github.com/jasonbinong/LearnWise)
-4. [15 Weeks at UMBC](https://github.com/jasonbinong/15-Weeks-At-UMBC)
-5. [Portfolio](https://github.com/jasonbinong/jasonbinong.github.io)
-
-## Technical Skills
-
-**Languages:** Java, Python, SQL, JavaScript  
-**Tools:** GitHub, Power BI, Microsoft Excel, Google Sheets, Oracle Cloud Infrastructure, AI automation tools  
-**Focus Areas:** Data analysis, generative AI, prompt engineering, AI model evaluation, large language models, cloud fundamentals, systems analysis, object-oriented programming, database management, agile development, version control
-
-## Certifications
-
-- IBM Artificial Intelligence Fundamentals
 - Google Data Analytics Professional Certificate
+- IBM Artificial Intelligence Fundamentals
 - Oracle Cloud Infrastructure 2025 Certified Foundations Associate
-
-## Current Direction
-
-I am building projects at the intersection of AI, information systems, and student productivity. My goal is to create tools that are not only portfolio pieces, but useful products that students could actually use to make better academic and career decisions.
